@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+    line-height: 1.5;
+    margin: 10px;
+    color: black;
+    position: relative;
+    font-family: Georgia;
+
+
+}
+.logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    margin: auto;
+}
+.links{
+    padding: 20px;
+    margin : 50px;
+    text-align: center;
+    background-color: green;
+}
+.links a:hover {
+    text-decoration: underline;
+
+}
+ph1{
+    font-style: italic;
+    color: grey;
+    font-family: 'Trebuchet MS';
+}
+ H4 {
+    font-weight: 10000;
+    font-style: italic;
+    color: aqua;
+ }
+.form img,.images img {
+    width: 20%;
+    height: 30%;
+    border-radius: 50%;
+    text-align: center;
+    box-shadow: green;
+    justify-content: center;
+}
+.form input {
+    padding: 10px  10px ;
+    border-radius: 20px;
+    display: block;
+    background-color: white;
+    width: 50%;
+    
+}
+.form textarea {
+    padding: 10px  10px;
+    border-radius: 20px;
+    background-color: azure;
+    width: 50%;
+    display: block;
+}
+.footer  footer{
+    text-align: center;
+    background-color: aqua;
+    justify-content: center;
+}
+.footer a ,footer h4{
+    background-color: aqua;
+    color: chocolate;
+    text-decoration: none;
+}
+.everyday {
+    color: beige;
+    line-height: 1.5;
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid gray;
+    box-shadow: 0 2px 5px;
+    border-radius: 8px;
+}
+.services {
+    display: grid;
+    width: 40%;
+    height: 40%;
+}
+.services img {
+    width: 50%;
+    height: 70%;
+    border-radius: 50%;
+}
+.services p {
+    display: grid;
+    color: blue;
+}
+.proper img {
+    width: 50%;
+    height: 60%;
+    border-radius: 60%;
+}
+
+/*Responsive design*/
+@media(max-width:900px) {
+.form input {
+    width: 70%;
+    height:70% ;
+
+}
+.footer footer  {
+    width: 98%;
+    height: 98%;
+}
+.video  video{
+    height: auto;
+    width:100%;
+}
+}
+
+
+
+
+    
